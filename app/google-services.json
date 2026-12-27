@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "834001134401",
+    "project_id": "stray-watch-1",
+    "storage_bucket": "stray-watch-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:834001134401:android:115c73071038a1a1f637c0",
+        "android_client_info": {
+          "package_name": "com.example.straywatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMezVorJDmP8YIr2rnxFBXlB_N8sXKMyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
